@@ -15,12 +15,21 @@ public class MainActivity extends AppCompatActivity {
     }
 
     public void test(View view) {
-        Toast
+        /*Toast
                 .makeText(MainActivity.this,
                         "Sprawdzenie działania aplikacji",
                         Toast.LENGTH_SHORT)
-                .show();
+                .show();*/
 
         view.setVisibility(View.INVISIBLE);
+    }
+    public void test1(View view) {
+        Toast
+                .makeText(MainActivity.this,
+                        "Ten kolor jest we fladze Polski",
+                        Toast.LENGTH_SHORT)
+                .show();
+
+        //view.setVisibility(View.INVISIBLE);
     }
 }
